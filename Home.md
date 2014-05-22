@@ -14,12 +14,13 @@ With this software you will be able to
   * URL merging (use to collide URLs)
   * URL rewriting
 
+**Actual status** : <u>Experimental</u>
 
-Status: <u>Experimental</u>
+gate.js is under the GPLv3 licence.
 
 # Documentation
 
 * How to configure Gate.JS [Configuration](Configuration)
 
 # The origin 
-
+The project has been design by Michael VERGOZ at BinarySEC.
