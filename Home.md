@@ -1,4 +1,3 @@
 # Welcome to the GateJS wiki!
 
-gateJsConfiguration
-
+[Configuration](Wiki Page Name)
