@@ -1,4 +1,6 @@
-`
+# Basic configuration
+
+```js
 var serverConfig = function(gcnf) { return({
 	serverProcess: 4,
 	hostname: "testServer0",
@@ -6,4 +8,8 @@ var serverConfig = function(gcnf) { return({
 })};
 
 module.exports = serverConfig;
-`
+```
+
+# Configuration references
+
+
