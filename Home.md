@@ -1,3 +1,8 @@
-# Welcome to the GateJS wiki!
+# Welcome to the Gate.JS wiki!
 
-[Configuration](Configuration)
+Status: <u>Experimental</u>
+
+# Documentation
+
+* How to configure Gate.JS [Configuration](Configuration)
+
