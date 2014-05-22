@@ -1,1 +1,3 @@
-Welcome to the gate wiki!
+# Welcome to the GateJS wiki!
+
+
