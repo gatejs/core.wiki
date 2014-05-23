@@ -23,4 +23,4 @@ gate.js is under the GPLv3 licence.
 * How to configure Gate.JS [Configuration](Configuration)
 
 # The origin 
-The project has been design by Michael VERGOZ at BinarySEC.
+The project has been designed by Michael VERGOZ at BinarySEC.
