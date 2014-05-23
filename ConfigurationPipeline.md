@@ -1,5 +1,5 @@
 # Pipeline configuration
-gate.js introduces a sweet feature use to operation on requests and responses. It has been design to feet every case of proxy interception programming. A gate.js pipeline is composed of opcodes (operation codes) which are used to handle the interception. 
+gate.js introduces a sweet feature use to operate on requests and responses. It has been designed to feet every case of proxy interception programming problems. A gate.js pipeline is composed of opcodes (operation codes) which are used to handle the interception. 
 
 For example the proxy retransmission to the source service are handled by an **opcode proxyPass** and it is generally set at the end of the pipeline. Another example would be the **cache opcode** which records responses and restore from disk when it possible. In the case of cache HIT, the **opcode proxyPass** will not be executed because **cache stops the pipeline flow**.
 
