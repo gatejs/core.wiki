@@ -31,8 +31,10 @@ http: {
 		isTproxy: false,
 		address: "0.0.0.0", 
 		port: 8080, 
-		method: 'host',
+		method: 'host', /* will be moved to proxyPass opcode */
 		pipeline: 'forwardPipe',
+		/* SSL part */
+		ssl: true,
 	},
 },
 ```
@@ -47,3 +49,19 @@ http: {
  * **tproxy-src-dst** spoof the source and use the destination address to emit connections
  * **tproxy-dst**  do not spoof the source address but use the destination address to emit connections
 6. **pipeline** is the name of the pipeline associated. //We need to explain it//
+
+# HTTPS and SSL options
+In order to activate SSL on the interface you must set **ssl** to **true**.
+
+SSL options are provided by node.js for more information please look at [tls.createServer() function](http://nodejs.org/api/tls.html#tls_tls_createserver_options_secureconnectionlistener). 
+
+* **ssl** enable or disable SSL on instance. default false.
+* **pfx** A string or Buffer containing the private key, certificate and CA certs of the server in PFX or PKCS12 format. (Mutually exclusive with the key, cert and ca options.)
+* **key** A string or Buffer containing the private key of the server in PEM format. (Required)
+* **passphrase** A string of passphrase for the private key or pfx.
+* **cert** A string or Buffer containing the certificate key of the server in PEM format. (Required)
+* **ca** An array of strings or Buffers of trusted certificates in PEM format. If this is omitted several well known "root" CAs will be used, like VeriSign. These are used to authorize connections.
+* **crl** Either a string or list of strings of PEM encoded CRLs (Certificate Revocation List)
+* **ciphers** A string describing the ciphers to use or exclude.
+
+More options could be applied please read node.js manual for further.
