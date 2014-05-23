@@ -10,6 +10,8 @@ You will be really impressed about the performance offered by a third-level lang
 
 With this software you will be able to 
 * run a reverse & forward HTTP proxy with high performance
+* run a Web Application Firewall with AI engine (will be released later)
+* protect yourself with web security gateway features
 * cache user content from reverse or forward HTTP operation 
   * URL merging (use to collide URLs)
   * URL rewriting
