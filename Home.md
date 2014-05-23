@@ -13,6 +13,7 @@ With this software you will be able to
 * cache user content from reverse or forward HTTP operation 
   * URL merging (use to collide URLs)
   * URL rewriting
+* exploit all CPU cores without tricky configurations
 
 **Actual status** : <u>Experimental, not working</u>
 
