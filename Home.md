@@ -22,6 +22,7 @@ gate.js is under the GPLv3 licence.
 
 * How to configure Gate.JS [Configuration](Configuration)
 * Setup [HTTP forward proxy](ConfigurationHttpForward)
+* Understanding [gate.js pipelines](ConfigurationPipeline)
 
 # The origin 
 The project has been designed by Michael VERGOZ at BinarySEC.
