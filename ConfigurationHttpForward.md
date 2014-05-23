@@ -2,7 +2,7 @@
 
 HTTP forward proxys are defined globaly in configuration as http sub-object:
 
-Here is an base example:
+Here is a base example:
 ```js
 var serverConfig = function(bs) { return({
 	serverProcess: 4,
