@@ -18,6 +18,7 @@ module.exports = serverConfig;
 4. **dataDir** is the global data directory. It will store files such as cached files or proxy temporary
 5. **logDir** is the logging directory use to store log files
 
-
 # Configuration references
+
+* [HTTP forward proxy](ConfigurationHttpForward)
 
