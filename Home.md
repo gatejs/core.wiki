@@ -4,7 +4,7 @@ gate.js is a proxy gateway which implements HTTP forward & reverse proxy. Its ma
 
 gate.js is in competition with all of HTTP proxy such as squid for forward proxy or NGINX, varnish, Apache for reverse proxy.
 
-Gate.js implements the technology coming from Google, V8 which is executed by the fabulous node.js framework. The asynchronous implementation of node.js a pure happiness and it allows us to provide the most flexible proxy. 
+Gate.js implements the technology coming from Google, V8 which is executed by the fabulous node.js framework. The asynchronous implementation of node.js is pure happiness and it allows us to provide the most flexible proxy. 
 
 You will be really impressed about the performance offered by a third-level language Javascript which has been transposed as second-level language with its own operation code assembly generator. Thanks to Google V8 for this contribution.
 
