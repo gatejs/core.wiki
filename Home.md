@@ -25,3 +25,5 @@ gate.js is under the GPLv3 licence.
 
 # The origin 
 The project has been designed by Michael VERGOZ at BinarySEC.
+
+http://www.binarysec.com/
