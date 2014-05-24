@@ -43,12 +43,7 @@ http: {
 2. **isTproxy** activates tproxy implementation (true or false) for the instance. Activating this options will make your http service replying with the destination address used by the user. It allows transprent L7 OSI interception. This option is actually only supported under Linux systems and needs iptables rules. Default is false (off)
 3. **address** is the service listening address, default 0.0.0.0
 4. **port** is the service port, default 80
-5. **method** is the forwarding method used to connect to source servers :
- * **host** : use the request host HTTP header with IP DNS resolving in order to emit connections
- * **tproxy-src-host** spoof the source address and use the IP DNS resolving to emit connections
- * **tproxy-src-dst** spoof the source and use the destination address to emit connections
- * **tproxy-dst**  do not spoof the source address but use the destination address to emit connections
-6. **pipeline** is the name of the pipeline associated. //We need to explain it//
+5. **pipeline** is the name of the pipeline associated. //We need to explain it//
 
 # HTTPS and SSL options
 In order to activate SSL on the interface you must set **ssl** to **true**.
