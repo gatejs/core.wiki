@@ -17,7 +17,7 @@ With this software you will be able to
   * URL rewriting
 * exploit all CPU cores without tricky configurations
 
-**Actual status** : <u>Experimental, not working</u>
+**Actual status** : <u>Experimental, working</u>
 
 gate.js is under the GPLv3 licence.
 
