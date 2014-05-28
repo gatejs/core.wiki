@@ -25,6 +25,7 @@ gate.js is under the GPLv3 licence.
 
 * How to configure Gate.JS [Configuration](Configuration)
 * Setup [HTTP forward proxy](ConfigurationHttpForward)
+* Setup [HTTP reverse proxy](ConfigurationHttpReverse)
 * Understanding [gate.js pipelines](ConfigurationPipeline)
 * Some [full configuration examples](ExampleBasic)
 
