@@ -16,6 +16,7 @@ With this software you will be able to
   * URL merging (use to collide URLs)
   * URL rewriting
 * exploit all CPU cores without tricky configurations
+* share cache data between different server using ACN (Associative Cache Network) which is a competitor of ICP (Internet Cache Protocol)
 
 **Actual status** : <u>Experimental, working</u>
 
