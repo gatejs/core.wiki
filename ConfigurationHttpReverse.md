@@ -96,6 +96,14 @@ A website configuration is stored using **confDir + /reverseSites/someconfig.js*
 * **locations** : defines the association between a pipeline & proxyStream with an URL request
 
 ## proxyStream - source servers
+* **host** : IP address of the source server  
+* **port** : TCP port of the source server, default to 80
+* **weight** : The proxy node weight used in load sharing, default to 1.
+* **https** : true to force using HTTPS, default false (off)
+* **timeout** : connection timeout (in second) default 10 seconds
+* **retry** : amount of retry after considering source server as down
+* **readTimeout** : read timeout for source server in second, default 900 seconds w/o data -NYI-
+
 ## locations - URL routing
 
 # HTTPS and SSL options
