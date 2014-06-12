@@ -95,6 +95,7 @@ A website configuration is stored using **confDir + /reverseSites/someconfig.js*
 * **proxyStream** : defines output stream contexts, explained below
 * **locations** : defines the association between a pipeline & proxyStream with an URL request
 
-
+## proxyStream - source servers
+## locations - URL routing
 
 # HTTPS and SSL options
