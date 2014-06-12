@@ -45,5 +45,56 @@ http: {
 4. **port** is the service port, default 80
 
 # Website configuration
+Each website has it owns configuration where different parameters can be used such as **proxyStream** or **locations**. It also has a dedicated pipeline used to control the website flow.
+
+A website configuration is stored using **confDir + /reverseSites/someconfig.js** for example: **/etc/gatejs/reverseSites/someconfig.js**
+
+```js
+{
+	name: 'gatejs.org',
+	serverName: [ "*.gatejs.org" ],
+	interfaces:  [ 'reverseInterface'],
+
+	proxyStream: {
+		nodeOne: {
+			type: "rr",
+			hybrid: true,
+			primary: [
+				{
+					host: "192.168.0.1", 
+					weight: 10
+				},
+				{
+					host: "192.168.0.2", 
+					weight: 10
+				},
+			],
+			secondary: [
+				{
+					host: "192.168.1.1", 
+					weight: 1
+				}
+			]
+		}
+	},
+	
+	locations: [
+		{ 
+			name: 'root',
+			regex: /.*/,
+			pipeline: [
+				['proxyPass', "nodeOne"],
+			]
+		}
+	],
+}
+```
+* **name** : name of the configuration used to create a context for the website, default is **default**. Logging used this name to split log files.
+* **serverName** : hostnames associated with the website, this field isn't a regex but a gatejs nreg which work faster than regex for host header association but it supports only wildcard (*). With Gatejs nreg you can defined multiple millions of websites w/o overhead.
+* **interfaces** : associate the website with an interface, if no interface specified then website is global
+* **proxyStream** : defines output stream contexts, explained below
+* **locations** : defines the association between a pipeline & proxyStream with an URL request
+
+
 
 # HTTPS and SSL options
