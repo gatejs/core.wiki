@@ -19,9 +19,9 @@ var serverConfig = function(bs) { return({
 
 	pipeline: {
 		myPipe: [
-			[bs.pipeline.cache],
-			[bs.pipeline.acn],
-			[bs.pipeline.proxyPass, 'host']
+			['cache'],
+			['acn'],
+			['proxyPass']
 		],
 	}
 })};
