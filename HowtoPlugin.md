@@ -1,5 +1,5 @@
 # How to make a plugin
-The file skeleton is very simple you just have to create a index.js file into you plugin directory.
+The file skeleton is very simple. You just have to create an index.js file into you plugin directory.
 
 The index.js must respects the following plugin template 
 ```js
