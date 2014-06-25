@@ -2,6 +2,8 @@
 
 Associative Cache Network (ACN) is a protocol defined by gatejs team in order to provider a unified way to share cache datas between servers. 
 
+But ACN is also the cache core engine of gatejs. It manages all files cached by forward or reverse proxy.
+
 The chose was taken to construct a new protocol in opposition with ICP (Internet Cache Protocol) because its design wasn't enough to support gatejs devel's ideas. 
 
 ACN is deeply present in the gatejs cache system. It is in fact the core engine. Every requests are managed by ACN (reverse or forward proxy requests). 
@@ -40,7 +42,9 @@ var serverConfig = function(bs) { return({
 		address: "224.0.0.174",
 		deadInterval: 2000,
 		pingInterval: 200,
-		deadRequest: 50
+		deadRequest: 50,
+		cleanDelay: 60000,
+		cleanInterval: 500
 	}
 })};
 
@@ -68,7 +72,9 @@ acn: {
 	address: "224.0.0.174",
 	deadInterval: 2000,
 	pingInterval: 200,
-	deadRequest: 50
+	deadRequest: 50,
+	cleanDelay: 60000,
+	cleanInterval: 500
 }
 
 ```
@@ -80,4 +86,5 @@ acn: {
 * **deadInterval** : Remote host dead interval, default 2000 (2seconds)
 * **pingInterval** : Multicast pings delay, default 200ms 
 * **deadRequest** : Delay before to consider an ACN request timeout, default 50 ms
-
+* **cleanDelay** : Delay before to start the clean engine, default 60000 (60 seconds)
+* **cleanInterval** : Interval between each scan of directory and file, default 500 (500 ms / 2 files per seconds)
