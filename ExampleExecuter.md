@@ -12,7 +12,7 @@ var serverConfig = function(bs) { return({
 	http: {
 		forwardInterface: {
 			type: 'forward',
-			port: 8080,
+			port: 80,
 			pipeline: 'pipetest'
 		}
 	},
@@ -25,7 +25,7 @@ var serverConfig = function(bs) { return({
 					pipe.response.setHeader("Content-Type", "application/x-ns-proxy-autoconfig");
 					pipe.response.write(
 						'function FindProxyForURL(url, host) {\n' +
-						'	return "PROXY wpad:8080; DIRECT";\n' +
+						'	return "PROXY wpad:80; DIRECT";\n' +
 						'}'
 					);
 					pipe.response.end();
