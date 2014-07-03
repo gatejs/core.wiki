@@ -24,6 +24,25 @@ module.exports = serverConfig;
 * **logDir** is the logging directory use to store log files
 * **confDir** is the directory to store specific gate.js configuration files
 
+# Agents
+Agents are made to keep alive connections made by gatejs.
+
+```js
+var serverConfig = function(gcnf) { return({
+	// [[..]]
+	agent: {
+		http: 30,
+		https: 30,
+		httpTproxy: 30,
+		httpsTproxy: 30,
+	},
+})};
+
+Default value for these parameters is 15 connexions per address:port.
+
+module.exports = serverConfig;
+```
+
 # Configuration references
 
 * [HTTP forward proxy](ConfigurationHttpForward)
