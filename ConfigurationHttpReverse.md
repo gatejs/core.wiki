@@ -36,6 +36,7 @@ http: {
 		port: 80, 
 		/* SSL part */
 		ssl: false,
+		isTproxy: false
 	},
 },
 ```
@@ -43,6 +44,7 @@ http: {
 1. **type** is the type of http interface, in our case you must define **reverse**.
 3. **address** is the service listening address, default 0.0.0.0
 4. **port** is the service port, default 80
+5. **isTproxy** activates response IP spoofing using TPROXY, default OFF (false)
 
 # Website configuration
 Each website has it owns configuration where different parameters can be used such as **proxyStream** or **locations**. It also has a dedicated pipeline used to control the website flow.
