@@ -2,7 +2,7 @@
 
 Associative Cache Network (ACN) is a protocol defined by gatejs team in order to provider a unified way to share cache datas between servers. 
 
-But ACN is also the cache core engine of gatejs. It manages all files cached by forward or reverse proxy.
+ACN is also the cache core engine of gatejs. It manages all files cached by forward or reverse proxy.
 
 The chose was taken to construct a new protocol in opposition with ICP (Internet Cache Protocol) because its design wasn't enough to support gatejs devel's ideas. 
 
