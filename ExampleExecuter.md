@@ -20,8 +20,8 @@ var serverConfig = function(bs) { return({
 	pipeline: {
 		pipetest: [
 			['executer', function(pipe) {
-				pipe.stop();
 				if(pipe.request.headers.host.match(/^wpad(:[0-9]+)?$/)) {
+					pipe.stop();
 					pipe.response.setHeader("Content-Type", "application/x-ns-proxy-autoconfig");
 					pipe.response.write(
 						'function FindProxyForURL(url, host) {\n' +
