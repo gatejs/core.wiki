@@ -102,7 +102,7 @@ A website configuration is stored using **confDir + /reverseSites/someconfig.js*
 * **host** : IP address of the source server  
 * **port** : TCP port of the source server, default to 80
 * **weight** : The proxy node weight used in load sharing, default to 1.
-* **localAddress** : Specify the IP to bind for network connections. NOTE: In the case network interface alias don't forget to use a /32 mask
+* **localAddress** : Specify the IP to bind for network connections. NOTE: In the case of network interface alias don't forget to use a /32 mask
 * **https** : true to force using HTTPS, default false (off)
 * **timeout** : connection timeout (in second) default 10 seconds
 * **retry** : amount of retry after considering source server as down
