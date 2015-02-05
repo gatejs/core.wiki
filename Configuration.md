@@ -12,6 +12,7 @@ var serverConfig = function(gcnf) { return({
 	dataDir: "/path/to/dataDir",
 	logDir: "/var/log/gatejs",
 	confDir: "/etc/gatejs",
+	hostsFile: "/etc/gatejs/hosts",
 })};
 
 module.exports = serverConfig;
@@ -27,6 +28,7 @@ module.exports = serverConfig;
 * **dataDir** is the global data directory. It will store files such as cached files or proxy temporary
 * **logDir** is the logging directory use to store log files
 * **confDir** is the directory to store specific gate.js configuration files
+* **hostsFile** is an optionnal configuration to specify the path to a surrogate /etc/hosts file
 
 # Agents
 Agents are made to keep alive connections made by gatejs.
